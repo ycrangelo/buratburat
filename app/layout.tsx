@@ -7,7 +7,7 @@ const cormorant = Cormorant_Garamond({ subsets: ['latin'], variable: '--font-cor
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans', display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'lumang kodak - ian',
+  title: 'EsangKalbo',
   description: 'A love letter, saved here just for you.',
   icons: {
     icon: [
