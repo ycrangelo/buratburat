@@ -21,7 +21,7 @@ export function LoveLetter() {
       <div className="page-grain" aria-hidden="true" />
       {!showLetter ? (
         <section className={`envelope-scene ${isOpen ? 'opening' : ''}`} aria-label="A letter for you">
-          <p className="eyebrow">Hallooooesang muwehehehehhehe</p>
+          <p className="eyebrow">Halloooo esang muwehehehehhehe</p>
           <h1 className="invitation font-serif">I have something<br />for you<span className="period">.</span></h1>
           <button
             className="envelope-button"
